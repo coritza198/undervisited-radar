@@ -32,3 +32,15 @@ shipped with the bounty kit, using each snapshot's recorded 30-day
 outcomes, and checked with the kit's own scorer. The program is
 deterministic, reads no clock and uses no randomness, so two runs write
 identical bytes.
+
+## Measured on the public examples
+
+Kit grade-local (two executions, byte-identical): **84 of 100 points**.
+The brief's example scores 1.0 (it names `g114` alone). Of the 12 practice
+snapshots, 10 pass the 0.4 bar — all three viral weeks (0.41–0.87), all
+three normal weeks (0.41–0.65), one quiet week (0.64) and all three
+no-breakout weeks (empty list, 1.0 each). The two remaining quiet weeks
+score 0.30 and 0.39, just under the bar. A last-week-slope variant raised
+the in-sample fit but failed a no-breakout week under leave-one-out
+cross-validation, so it was rejected in favour of the steadier model.
+Each case runs in well under 0.2 seconds of the 2-second cap.
